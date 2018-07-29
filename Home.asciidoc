@@ -1,6 +1,11 @@
 Welcome to the React.NET wiki!
 
+Security Vulnerability Public Notice
 
-[Security Vulnerability Public Notice](https://github.com/Cristie/React.NET/wiki/Security-Vulnerability)
+There is a security vulnerability in one or more of React.NET dependencies.
 
-All Rights Reserved
+
+1. Gemfile.lock: Sparklemotion/nokogirl
+
+
+2. src.React.Core/packagelock.json: jonschlinkert/mixin-deep  https://nvd.nist.gov/vuln/detail/CVE-2018-3719[CVE-2018-3719]
