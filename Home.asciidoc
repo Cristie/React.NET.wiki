@@ -7,3 +7,5 @@ There is a security vulnerability in one or more of React.NET dependencies.
 1. Gemfile.lock: Sparklemotion/nokogirl
 
 2. src.React.Core/packagelock.json: jonschlinkert/mixin-deep  https://nvd.nist.gov/vuln/detail/CVE-2018-3719[CVE-2018-3719]
+
+Copyright(c) Christine Sindelar. All Rights Reserved.
